@@ -76,8 +76,8 @@ nav a, footer a { display: flex; align-items: center; min-height: 44px }
   position: absolute;
   inset: 0 -6%;
   z-index: -1;
-  background: radial-gradient(#26515a 0.8px, transparent 1px) center / 19px 19px;
-  mask-image: linear-gradient(to right, transparent, #0003 10%, #0005 64%, #0006 87%, transparent);
+  background: radial-gradient(#305861 .95px, transparent 1.2px) center / 19px 19px;
+  mask-image: linear-gradient(to right, transparent, #0005 10%, #0005 64%, #0006 87%, transparent);
 }
 .intro { min-width: 0; padding: 3.5rem 0; z-index: 1 }
 .eyebrow, dt {
@@ -87,7 +87,7 @@ nav a, footer a { display: flex; align-items: center; min-height: 44px }
   letter-spacing: .12em;
 }
 .eyebrow span { margin: 0 .45em }
-h1 { margin: .13em 0 .17em -.05em; font-size: clamp(4rem, 8.3vw, 7.2rem); font-weight: 800; letter-spacing: -.075em }
+h1 { margin: .13em 0 .17em -.05em; font-size: clamp(4rem, 8.3vw, 7.2rem); font-weight: 800; letter-spacing: -.052em; word-spacing: .055em }
 h1 span { display: inline-block; width: .145em; height: .145em; margin-left: .06em; background: var(--mint); color: transparent }
 .lead { font-size: clamp(1.25rem, 2.02vw, 1.72rem); max-width: 22em; line-height: 1.38; letter-spacing: -.028em; text-wrap: pretty }
 .actions { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; margin-top: 2.1rem; position: relative }
@@ -205,7 +205,7 @@ footer span { margin-right: auto }
   :root { --nav: 4rem }
   nav { font-size: clamp(.78rem, 3.5vw, .96rem); justify-content: space-between; gap: .25rem }
   .brand { font-size: 1.55rem; margin: 0 }
-  .contact-link { margin: 0; padding: .3em .6em; min-height: 36px }
+  .contact-link { margin: 0; padding: .3em .6em; min-height: 40px }
   .contact-link .arrow { display: none }
   .hero { display: flex; flex-direction: column; text-align: center; padding: 2.6rem 0 1rem }
   .intro { padding: 0 }
